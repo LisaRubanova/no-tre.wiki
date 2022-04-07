@@ -7,6 +7,10 @@ Welcome to the no-tre wiki!
 ## Правила работы с репозиторием.
 ![Схема работы с репозиторием](https://user-images.githubusercontent.com/74075574/158654422-961743a2-f4d4-4723-9929-ab5ba6f37d9c.PNG)
 
+## Диаграмма классов.
+![Диаграма классов](https://sun9-19.userapi.com/impg/6CEkE7Jsvym4nN6W_lI44odl3HOe90JyjXTM5Q/GKMdn-pduwk.jpg?size=681x522&quality=96&sign=e1aa7c2b97e82c119982c9a0ff5b54bf&type=album)
+
+
 ## Отчеты.
 
 Неделя 14 - 20 (март):
