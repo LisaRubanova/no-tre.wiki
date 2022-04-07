@@ -10,6 +10,9 @@ Welcome to the no-tre wiki!
 ## Диаграмма классов.
 ![Диаграма классов](https://sun9-19.userapi.com/impg/6CEkE7Jsvym4nN6W_lI44odl3HOe90JyjXTM5Q/GKMdn-pduwk.jpg?size=681x522&quality=96&sign=e1aa7c2b97e82c119982c9a0ff5b54bf&type=album)
 
+## UseCase.
+![UseCase](https://sun9-78.userapi.com/impg/7OGH29UWL22tXAkI0a2CHbz_nJH9fY3PLUMm7w/VvO6pBUghz8.jpg?size=2048x1444&quality=96&sign=725b3715aa65414a64a3a81fb0862911&type=album)
+
 
 ## Отчеты.
 
