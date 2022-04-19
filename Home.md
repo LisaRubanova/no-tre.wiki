@@ -35,6 +35,7 @@ Welcome to the no-tre wiki!
 * docker
 
 Неделя 11 - 17 (апрель):
+* комментарии doxygen
 
 Неделя 18 - 24 (апрель):
 
